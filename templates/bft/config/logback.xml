@@ -1,4 +1,4 @@
-<configuration debug="false"> 
+<configuration debug="true">
 
   <!-- Logging to console -->
   <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender"> 
@@ -32,18 +32,18 @@
   </appender>
 
 
-  <root level="INFO">
+  <root level="DEBUG">
     <!-- To use async logging use ref="ASYNC" instead -->
     <appender-ref ref="STDOUT" />
   </root>
   
-  <logger name="org.hyperledger.fabric.sdk" level="OFF" />
-  <logger name="bftsmart" level="INFO" />
-  <logger name="bft" level="INFO" />
-  <logger name="io.netty" level="OFF" />
-  <logger name="throughput" level="INFO" >
+  <logger name="org.hyperledger.fabric.sdk" level="DEBUG" />
+  <logger name="bftsmart" level="DEBUG" />
+  <logger name="bft" level="DEBUG" />
+  <logger name="io.netty" level="DEBUG" />
+  <logger name="throughput" level="DEBUG" >
 
-    <appender-ref ref="THROUGHPUT_FILE" />
+<!--    <appender-ref ref="THROUGHPUT_FILE" />-->
   </logger>
 
   <logger name="latency" level="INFO" >
